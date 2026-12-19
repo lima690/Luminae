@@ -1,0 +1,21 @@
+
+
+# Local database configuration
+/config/db.php
+
+# Personal uploaded images
+/uploads/profile/*
+/uploads/special/*
+/uploads/gallery/*
+
+# Keep upload folders
+!/uploads/profile/.gitkeep
+!/uploads/special/.gitkeep
+!/uploads/gallery/.gitkeep
+
+# Editor and system files
+.vscode/
+.idea/
+.DS_Store
+*.log
+
