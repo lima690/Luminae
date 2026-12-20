@@ -27,7 +27,7 @@
 ## 📸 Screenshots
 
 ### Dashboard
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](screenshots/Dashboard.png)
 
 ### Mood Summary
 ![Mood Summary](screenshots/mood-summary.png)
