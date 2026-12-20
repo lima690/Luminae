@@ -70,23 +70,18 @@ The application provides a personalized dashboard with different tools for maint
 Luminae/
 │
 ├── assets/
-│   ├── style.css
-│   ├── cat.png
-│   └── cat1.png
+│   └── style.css
 │
 ├── database/
 │   └── schema.sql
 │
 ├── includes/
-│   ├── auth.php
-│   ├── header.txt
-│   └── footer.txt
+│   └── auth.php
 │
 ├── moments/
 │   ├── add.php
 │   ├── delete.php
-│   ├── edit.php
-│   └── ...
+│   └── edit.php
 │
 ├── screenshots/
 │   ├── Dashboard.png
