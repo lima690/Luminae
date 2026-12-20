@@ -65,6 +65,8 @@ The application provides a personalized dashboard with different tools for maint
 ---
 
 ## 📂 Project Structure
+
+```text
 Luminae/
 │
 ├── assets/
@@ -84,7 +86,6 @@ Luminae/
 │   ├── add.php
 │   ├── delete.php
 │   ├── edit.php
-│   ├── update.txt
 │   └── ...
 │
 ├── screenshots/
@@ -114,6 +115,7 @@ Luminae/
 ├── logout.php
 ├── loading.php
 └── README.md
+```
 
 ## ⚙️ Installation & Setup
 
