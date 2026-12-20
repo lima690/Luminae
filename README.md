@@ -65,8 +65,6 @@ The application provides a personalized dashboard with different tools for maint
 ---
 
 ## 📂 Project Structure
-
-```text
 Luminae/
 │
 ├── assets/
@@ -86,7 +84,8 @@ Luminae/
 │   ├── add.php
 │   ├── delete.php
 │   ├── edit.php
-│   └── update.txt
+│   ├── update.txt
+│   └── ...
 │
 ├── screenshots/
 │   ├── dashboard.png
@@ -95,6 +94,11 @@ Luminae/
 │   ├── moments.png
 │   ├── budget-overview.png
 │   └── money-journal.png
+│
+├── uploads/
+│   ├── gallery/
+│   ├── profile/
+│   └── special/
 │
 ├── index.php
 ├── login.php
@@ -108,10 +112,8 @@ Luminae/
 ├── special.php
 ├── settings.php
 ├── logout.php
+├── loading.php
 └── README.md
-```
-
----
 
 ## ⚙️ Installation & Setup
 
@@ -148,15 +150,21 @@ Luminae/
    database/schema.sql
    ```
 
-7. Create your local database configuration file at `config/db.php` and configure your MySQL connection credentials and port.
+7. Create a `config` folder in the project root if it does not already exist.
 
-8. Open the application:
+8. Inside the `config` folder, create a file named `db.php` and configure your local MySQL connection:
 
-   ```text
-   http://localhost/Luminae/
-   ```
+```php
+<?php
+$conn = new mysqli("127.0.0.1", "root", "", "luminae_db", 3307);
 
----
+if ($conn->connect_error) {
+    die("Connection Failed: " . $conn->connect_error);
+}
+?>
+```
+
+**Note:** Update the database username, password, and port according to your local MySQL configuration. This file is excluded from the GitHub repository for security reasons.
 
 ## 🚀 How to Use
 
