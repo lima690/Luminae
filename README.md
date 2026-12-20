@@ -89,7 +89,7 @@ Luminae/
 │   └── ...
 │
 ├── screenshots/
-│   ├── dashboard.png
+│   ├── Dashboard.png
 │   ├── mood-summary.png
 │   ├── mood-calendar.png
 │   ├── moments.png
@@ -115,7 +115,6 @@ Luminae/
 ├── logout.php
 ├── loading.php
 └── README.md
-```
 
 ## ⚙️ Installation & Setup
 
