@@ -101,6 +101,7 @@ Luminae/
 ├── settings.php
 ├── logout.php
 ├── loading.php
+├── .gitignore
 └── README.md
 
 ## ⚙️ Installation & Setup
