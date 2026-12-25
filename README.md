@@ -36,33 +36,25 @@ The application provides a personalized dashboard with different tools for maint
 
 ---
 
-## 📸 Application Screenshots
+## Screenshots
 
-### 1. Dashboard Overview
-
+### Dashboard
 ![Dashboard](./screenshots/Dashboard.png)
 
-### 2. Mood Summary
-
+### Mood Summary
 ![Mood Summary](./screenshots/mood-summary.png)
 
-### 3. Mood Calendar
-
+### Mood Calendar
 ![Mood Calendar](./screenshots/mood-calendar.png)
 
-### 4. Moments & Memory Journal
-
+### Moments
 ![Moments](./screenshots/moments.png)
 
-### 5. Budget Overview
-
+### Budget Overview
 ![Budget Overview](./screenshots/budget-overview.png)
 
-### 6. Money Journal
-
+### Money Journal
 ![Money Journal](./screenshots/money-journal.png)
-
----
 
 ## 📂 Project Structure
 
