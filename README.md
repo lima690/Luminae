@@ -101,6 +101,7 @@ Luminae/
 ├── settings.php
 ├── logout.php
 ├── loading.php
+├── .gitattributes
 ├── .gitignore
 └── README.md
 
